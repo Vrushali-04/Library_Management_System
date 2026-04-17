@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Library Management System Color Palette */
+    --background: 40 43% 93%; /* Soft Beige #F6F0E6 */
+    --foreground: 24 38% 14%; /* Text Dark #2E221A */
+
+    --card: 35 40% 85%; /* Cream #E8DCCB */
+    --card-foreground: 24 38% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 38% 14%;
+
+    --primary: 37 62% 41%; /* Gold #A77B28 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 42% 25%; /* Dark Brown #5B3B26 */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 35 40% 85%;
+    --muted-foreground: 25 14% 42%; /* Muted #7A695D */
+
+    --accent: 25 14% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 30% 75%;
+    --input: 35 30% 80%;
+    --ring: 37 62% 41%;
+
+    --radius: 0.75rem;
+
+    /* Custom colors */
+    --gold: 37 62% 41%;
+    --gold-dark: 37 66% 34%;
+    --brown-dark: 25 42% 25%;
+    --beige: 40 43% 93%;
+    --cream: 35 40% 85%;
+    --footer: 15 43% 13%;
+    --text-dark: 24 38% 14%;
+
+    /* Sidebar */
+    --sidebar-background: 35 40% 85%;
+    --sidebar-foreground: 24 38% 14%;
+    --sidebar-primary: 37 62% 41%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 42% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 35 30% 75%;
+    --sidebar-ring: 37 62% 41%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+@layer components {
+  .card-elegant {
+    @apply bg-white rounded-xl shadow-elegant;
+  }
+
+  .btn-gold {
+    @apply bg-gradient-to-r from-primary to-gold-dark text-white font-semibold rounded-full px-6 py-3 transition-all duration-300 hover:shadow-gold hover:scale-105;
+  }
+
+  .btn-outline-gold {
+    @apply border-2 border-primary text-primary font-semibold rounded-full px-6 py-3 transition-all duration-300 hover:bg-primary hover:text-white;
+  }
+}
+
+@layer utilities {
+  .shadow-elegant {
+    box-shadow: 0px 8px 30px rgba(46, 34, 26, 0.12);
+  }
+
+  .shadow-gold {
+    box-shadow: 0px 8px 20px rgba(167, 123, 40, 0.3);
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(37, 62%, 41%) 0%, hsl(37, 66%, 34%) 100%);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(37, 62%, 41%) 0%, hsl(37, 66%, 34%) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
